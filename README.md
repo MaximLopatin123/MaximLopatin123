@@ -28,5 +28,5 @@ Junior web developer based in Rostov-on-Don, Russia. I build web apps - from lan
 
 ## Contact
 
-- Telegram: [@your_telegram]
-- Email: [your@email.com]
+- Telegram: [@Pezzonovanteeeq]
+- Email: [ml0061419@gmail.com]
