@@ -1,32 +1,31 @@
-# Hi, I'm Maxim
+# Максим Лопатин · AI Engineer
 
-Junior web developer based in Rostov-on-Don, Russia. I build web apps - from landing pages to CRM systems and AI-powered SaaS tools.
+Разрабатываю **IQCall** — систему, которая помогает руководителю отдела продаж проверять договорённости по звонкам. Работаю с распознаванием речи, локальными языковыми моделями и данными amoCRM.
 
-## Tech Stack
+[Telegram](https://t.me/Pezzonovanteeeq)　·　[Почта](mailto:ml0061419@gmail.com)　·　[English](https://github.com/MaximLopatin123/MaximLopatin123/blob/main/README.en.md)
 
-**Backend:** Python, Flask, SQLAlchemy, SQLite
+## IQCall
 
-**Frontend:** HTML, CSS, JavaScript, React, Next.js, Tailwind CSS
+> **Пример · 00:18**　«В пятницу до 16:00 пришлю смету».
 
-**AI/APIs:** Yandex SpeechKit, YandexGPT, amoCRM OAuth 2.0
+Как проверить, что менеджер действительно назвал срок? В IQCall я связал выводы модели с фрагментами записи. Руководитель может открыть нужную реплику и услышать её в контексте.
 
-**Deploy:** Railway, Nginx, Gunicorn, systemd, Ubuntu VPS
+- **Речь и LLM.** Подключил GigaAM и Whisper для расшифровки звонков, Qwen через Ollama — для анализа разговора и оценки по критериям отдела продаж.
+- **Проверка ответов.** Если модель склеивает две реплики в одну цитату, валидатор запрашивает исправление. При повторной ошибке система останавливает разбор.
+- **Интеграция с amoCRM.** Объединил звонки и историю сделки. Разграничил доступ к записям и отчётам по компаниям и отделам.
 
-## Projects
+[Разбор архитектуры IQCall](https://github.com/MaximLopatin123/MaximLopatin123/blob/main/IQCall.md)　·　[Пример проверки цитат на Python](https://github.com/MaximLopatin123/MaximLopatin123/tree/main/evidence)
 
-| Project | Description | Stack |
-|---|---|---|
-| [IQCall](https://github.com/MaximLopatin123/iqcall) | AI platform for sales call quality control - transcribes calls and scores them against a checklist | Python, Flask, Yandex SpeechKit, YandexGPT, amoCRM |
-| [CRM Full](https://github.com/MaximLopatin123/crm-full) | Lightweight CRM for client and deal management with pipeline view | Python, Flask, SQLite, Vanilla JS |
-| [Odyssey](https://github.com/MaximLopatin123/odyssey) | Landing page for a computer gaming club | Next.js, TypeScript, Tailwind CSS |
+### ChatGPT и локальная Qwen для работы с документами
 
-## Currently Learning
+Спроектировал архитектуру помощника для подготовки коммерческих предложений, протоколов встреч и отчётов. По моей схеме **Qwen** на локальном сервере находит нужные условия в загруженных документах и расшифровках. **ChatGPT** получает разрешённые обезличенные данные и составляет черновик. Реквизиты клиента IQCall подставляет в документ локально.
 
-- React, Next.js (App Router)
-- Docker
-- PostgreSQL
+**Стек**　Python · Flask · SQLAlchemy · SQLite · Ollama · JavaScript · Linux · Nginx · Gunicorn
 
-## Contact
+## Веб-проекты
 
-- Telegram: [@Pezzonovanteeeq]
-- Email: [ml0061419@gmail.com]
+| [Дом Лидер ↗](https://maximlopatin123.github.io/domlider-demo/) | [Деколь Мебель ↗](https://maximlopatin123.github.io/dekol-mebel-demo/) |
+| :--- | :--- |
+| [![Дом Лидер, дом в сосновом лесу](https://raw.githubusercontent.com/MaximLopatin123/MaximLopatin123/main/assets/dom-lider.jpg)](https://maximlopatin123.github.io/domlider-demo/) | [![Деколь Мебель, кухня с деревянными фасадами](https://raw.githubusercontent.com/MaximLopatin123/MaximLopatin123/main/assets/dekol.jpg)](https://maximlopatin123.github.io/dekol-mebel-demo/) |
+| Каталог домов с планировками и интерактивной 3D-моделью на Three.js. | Каталог из 68 моделей мебели с галереями и навигацией по категориям. |
+| [Демо](https://maximlopatin123.github.io/domlider-demo/) · [Код](https://github.com/MaximLopatin123/domlider-demo) | [Демо](https://maximlopatin123.github.io/dekol-mebel-demo/) · [Код](https://github.com/MaximLopatin123/dekol-mebel-demo) |
