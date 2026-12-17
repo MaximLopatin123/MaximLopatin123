@@ -1,4 +1,4 @@
-# Maxim Lopatin · AI Engineer
+# Maxim Lopatin · AI Engineer
 
 I build **IQCall**, a call analytics system that helps sales teams verify what was agreed with a customer. I work on speech recognition, local LLM inference and integrations with amoCRM.
 
@@ -24,7 +24,7 @@ I designed a workflow for drafting proposals, meeting minutes and deal summaries
 
 ## Selected web projects
 
-| [Dom Lider ↗](https://maximlopatin123.github.io/domlider-demo/) | [Dekol Furniture ↗](https://maximlopatin123.github.io/dekol-mebel-demo/) |
+| [Dom Lider](https://maximlopatin123.github.io/domlider-demo/) | [Dekol Furniture](https://maximlopatin123.github.io/dekol-mebel-demo/) |
 | :--- | :--- |
 | [![House project](./assets/dom-lider.jpg)](https://maximlopatin123.github.io/domlider-demo/) | [![Kitchen design](./assets/dekol.jpg)](https://maximlopatin123.github.io/dekol-mebel-demo/) |
 | House plans and an interactive Three.js model. | A 68-item furniture catalog with galleries and category navigation. |
